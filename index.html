@@ -1,0 +1,111 @@
+<!DOCTYPE html><html lang="es"><head><title>Ahorro Compartido — App iOS</title><meta name="viewport" content="width=device-width, initial-scale=1"><meta property="og:title" content="Ahorro Compartido — App iOS"><meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1440px;min-height:900px;overflow-x:hidden;font-family:Inter,-apple-system,sans-serif;
+  background:radial-gradient(90% 90% at 80% 10%,#d9f3e6 0%,#eef8f2 40%,#f6fbf8 100%);display:flex;align-items:center;gap:70px;padding:0 90px}
+.copy{width:430px}
+.copy small{font-size:15px;font-weight:600;color:#299e6b;letter-spacing:.08em;text-transform:uppercase}
+.copy h1{font-size:58px;line-height:1.02;letter-spacing:-2px;color:#142620;margin:14px 0 18px}
+.copy p{font-size:19px;color:#5a6b64;line-height:1.5}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
+.pills span{font-size:14px;font-weight:600;padding:8px 14px;border-radius:99px;background:#fff;color:#299e6b;border:1px solid #cfe9dc}
+.phones{display:flex;gap:34px;align-items:center}
+.phone{width:340px;height:720px;border-radius:54px;background:#111;padding:12px;box-shadow:0 40px 80px -30px rgba(20,60,40,.45)}
+.phone:nth-child(2){transform:translateY(40px)}
+.scr{width:100%;height:100%;border-radius:44px;overflow:hidden;background:#f2faf5;position:relative}
+.status{height:46px;display:flex;justify-content:space-between;align-items:center;padding:0 28px;font-size:14px;font-weight:600;color:#142620}
+.island{position:absolute;top:10px;left:50%;margin-left:-58px;width:116px;height:32px;border-radius:20px;background:#000}
+.cnt{padding:8px 18px}
+h2{font-size:30px;font-weight:800;color:#142620;letter-spacing:-.5px;margin:4px 0 10px}
+.cap{font-size:12px;color:#667a72;font-weight:500}
+.big{font-size:32px;font-weight:800;color:#142620;letter-spacing:-.5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.env{background:#fff;border-radius:18px;padding:12px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.ic{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:14px;margin-bottom:8px}
+.env b{display:block;font-size:12px;color:#142620;line-height:1.25;min-height:30px}
+.env .m{font-size:15px;font-weight:700;color:#142620;margin-top:4px}
+.env .pc{font-size:10.5px;color:#667a72}
+.bar{height:5px;border-radius:9px;background:#e7efe9;margin-top:7px;overflow:hidden}.bar i{display:block;height:100%;border-radius:9px}
+.fab{position:absolute;right:20px;bottom:96px;width:56px;height:56px;border-radius:50%;background:#299e6b;color:#fff;font-size:30px;display:grid;place-items:center;box-shadow:0 8px 18px rgba(41,158,107,.45)}
+.tabs{position:absolute;left:0;right:0;bottom:0;height:80px;background:rgba(255,255,255,.92);border-top:1px solid #e3ece7;display:flex;justify-content:space-around;padding-top:12px}
+.tabs div{font-size:10px;color:#8a9a93;text-align:center;font-weight:500}.tabs div.on{color:#299e6b}
+.tabs svg{width:24px;height:24px;display:block;margin:0 auto 3px}
+.goal{background:#fff;border-radius:20px;padding:16px;margin-top:12px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.goal .t{display:flex;justify-content:space-between;align-items:center}
+.goal b{font-size:15px;color:#142620}.goal .tag{font-size:10px;font-weight:700;color:#299e6b;background:#e3f5ec;padding:3px 8px;border-radius:99px}
+.goal .nums{display:flex;justify-content:space-between;font-size:12px;color:#667a72;margin-top:10px}
+.goal .bar{height:9px}
+.chart{background:#fff;border-radius:20px;padding:16px;margin-top:12px}
+.chart b{font-size:14px;color:#142620}
+.cols{display:flex;align-items:flex-end;gap:9px;height:110px;margin-top:12px}
+.cols i{flex:1;border-radius:6px 6px 3px 3px;background:linear-gradient(#5cc896,#299e6b)}
+.months{display:flex;gap:9px;margin-top:6px}.months span{flex:1;text-align:center;font-size:9.5px;color:#8a9a93}
+.who{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12px;color:#667a72}
+.av{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:11px;font-weight:700}
+</style></head><body>
+<div class="copy">
+  <small>App iOS · SwiftUI</small>
+  <h1>Ahorro Compartido</h1>
+  <p>Presupuesto por sobres, metas de ahorro en pareja y ubicación compartida. Cada cobro se reparte solo entre los sobres según el porcentaje de cada uno.</p>
+  <div class="pills"><span>Swift</span><span>SwiftUI</span><span>MVVM</span><span>MapKit</span></div>
+</div>
+<div class="phones">
+  <div class="phone"><div class="scr"><div class="island"></div>
+    <div class="status"><span>9:41</span><span>5G ▮▮▮</span></div>
+    <div class="cnt">
+      <h2>Mi Presupuesto</h2>
+      <div class="cap">Quincenal</div>
+      <div class="big">$ 1.284.500</div>
+      <div class="cap">Saldo total disponible</div>
+      <div class="grid">
+        <div class="env"><div class="ic" style="background:#4A90D9">⌂</div><b>Gastos Fijos / Alquiler</b><div class="m">$ 512.000</div><div class="pc">40% del ingreso</div><div class="bar"><i style="width:78%;background:#4A90D9"></i></div></div>
+        <div class="env"><div class="ic" style="background:#9B59B6">✎</div><b>Herramientas / Inversión</b><div class="m">$ 192.000</div><div class="pc">15% del ingreso</div><div class="bar"><i style="width:64%;background:#9B59B6"></i></div></div>
+        <div class="env"><div class="ic" style="background:#E91E63">♥</div><b>Salidas / Pareja</b><div class="m">$ 141.500</div><div class="pc">15% del ingreso</div><div class="bar"><i style="width:46%;background:#E91E63"></i></div></div>
+        <div class="env"><div class="ic" style="background:#27AE60">●</div><b>Ahorro Intocable</b><div class="m">$ 256.000</div><div class="pc">20% del ingreso</div><div class="bar"><i style="width:100%;background:#27AE60"></i></div></div>
+        <div class="env"><div class="ic" style="background:#F39C12">▣</div><b>Gastos Libres</b><div class="m">$ 183.000</div><div class="pc">10% del ingreso</div><div class="bar"><i style="width:22%;background:#F39C12"></i></div></div>
+      </div>
+    </div>
+    <div class="fab">+</div>
+    <div class="tabs">
+      <div class="on"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg>Inicio</div>
+      <div><svg viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="6" width="20" height="12" rx="2"/></svg>Ahorros</div>
+      <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/></svg>Mapa</div>
+      <div><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>Ajustes</div>
+    </div>
+  </div></div>
+  <div class="phone"><div class="scr"><div class="island"></div>
+    <div class="status"><span>9:41</span><span>5G ▮▮▮</span></div>
+    <div class="cnt">
+      <h2>Ahorros</h2>
+      <div class="cap">Mis metas</div>
+      <div class="goal"><div class="t"><b>Vacaciones en Bariloche</b><span class="tag">Meta compartida</span></div>
+        <div class="nums"><span>$ 1.380.000 de $ 2.000.000</span><span>69%</span></div>
+        <div class="bar"><i style="width:69%;background:#299e6b"></i></div>
+        <div class="cap" style="margin-top:8px">96 días para cumplir la meta</div>
+        <div class="who"><span class="av" style="background:#299e6b">C</span><span class="av" style="background:#4A90D9;margin-left:-14px">M</span>Aportan los dos</div></div>
+      <div class="goal"><div class="t"><b>Fondo de emergencia</b><span class="tag" style="background:#fff3e0;color:#e08a1e">Personal</span></div>
+        <div class="nums"><span>$ 420.000 de $ 1.200.000</span><span>35%</span></div>
+        <div class="bar"><i style="width:35%;background:#e08a1e"></i></div></div>
+      <div class="chart"><b>Evolución del ahorro</b>
+        <div class="cols"><i style="height:22%"></i><i style="height:35%"></i><i style="height:41%"></i><i style="height:52%"></i><i style="height:63%"></i><i style="height:74%"></i><i style="height:88%"></i></div>
+        <div class="months"><span>Jun</span><span>Jul</span><span>Ago</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dic</span></div></div>
+    </div>
+    <div class="tabs">
+      <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg>Inicio</div>
+      <div class="on"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="6" width="20" height="12" rx="2"/></svg>Ahorros</div>
+      <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/></svg>Mapa</div>
+      <div><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>Ajustes</div>
+    </div>
+  </div></div>
+</div>
+<script>
+/* La maqueta está diseñada a 1440x900: se escala para que entre en cualquier pantalla */
+(function(){function ajustar(){var cw=document.documentElement.clientWidth;var b=document.body;var apilar=cw<820;b.style.width=apilar?"760px":"";b.style.flexDirection=apilar?"column":"";b.style.padding=apilar?"60px 40px 140px":"";b.style.gap=apilar?"44px":"";b.style.alignItems=apilar?"flex-start":"";var base=apilar?760:1440;var z=Math.min(cw/base,1);b.style.zoom=z;document.documentElement.style.background=getComputedStyle(document.body).backgroundColor;}
+addEventListener('resize',ajustar);ajustar();})();
+</script>
+<div style="position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:99999;display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:center;max-width:calc(100vw - 24px);padding:10px 16px;border-radius:12px;background:rgba(15,14,20,.92);color:#e9e6f2;font:500 13px/1.4 system-ui,sans-serif;box-shadow:0 10px 30px -8px rgba(0,0,0,.5);zoom:1" id="cartel-demo">
+<span>App de iOS: esta página muestra sus pantallas</span>
+<a href="https://github.com/carolinalobo-dev/AppdeAhorro" style="color:#7ee0c3;font-weight:600;text-decoration:none">Ver el código →</a>
+<a href="https://carolinalobo-dev.github.io/#proyectos" style="color:#b9a7ff;font-weight:600;text-decoration:none">Portfolio de Carolina Lobo →</a></div>
+<script>(function(){var c=document.getElementById('cartel-demo');function f(){var cw=document.documentElement.clientWidth;c.style.zoom=1/Math.min(cw/(cw<820?760:1440),1);}addEventListener('resize',f);f();})();</script></body></html>
